@@ -1,8 +1,41 @@
-// Hero drink picker
-const pick=document.getElementById('pick');
-if(pick){const cups=[...document.querySelectorAll('#cups img')],tabs=[...pick.children],stageEl=document.querySelector('.show');let now=0;
-  const show=i=>{if(i===now)return;cups.forEach((c,n)=>{c.classList.toggle('on',n===i);c.classList.toggle('was',n===now);n===i?c.removeAttribute('aria-hidden'):c.setAttribute('aria-hidden','true');});tabs.forEach((t,n)=>t.setAttribute('aria-pressed',n===i));stageEl.dataset.drink=i;now=i;};
-  tabs.forEach((t,i)=>t.addEventListener('click',()=>show(i)));
-  let x=null;const stage=document.querySelector('.hero'); // swipe the drink on a phone
-  stage.addEventListener('touchstart',e=>{x=e.touches[0].clientX;},{passive:true});
-  stage.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x;if(Math.abs(d)>50)show((now+(d<0?1:cups.length-1))%cups.length);},{passive:true});}
+const stage = document.querySelector('.drink-stage');
+const display = stage.querySelector('.drink-display');
+const picker = stage.querySelector('.drink-picker');
+const buttons = Array.from(picker.querySelectorAll('button'));
+const photos = Array.from(display.querySelectorAll('img'));
+
+picker.hidden = false;
+
+function selectDrink(index) {
+  stage.dataset.drink = String(index);
+
+  photos.forEach((photo, photoIndex) => {
+    photo.hidden = index !== photoIndex;
+  });
+
+  buttons.forEach((button, buttonIndex) => {
+    button.setAttribute('aria-pressed', String(index === buttonIndex));
+  });
+}
+
+buttons.forEach((button, index) => {
+  button.addEventListener('click', () => selectDrink(index));
+});
+
+let start;
+display.addEventListener('touchstart', event => {
+  start = event.touches.length === 1 ? event.touches[0] : undefined;
+}, { passive: true });
+display.addEventListener('touchcancel', () => { start = undefined; });
+display.addEventListener('touchend', event => {
+  if (!start) return;
+  const end = event.changedTouches[0];
+  const dx = end.clientX - start.clientX;
+  const dy = end.clientY - start.clientY;
+  start = undefined;
+  if (Math.abs(dx) < 50 || Math.abs(dx) <= Math.abs(dy)) return;
+
+  const current = Number(stage.dataset.drink);
+  const step = dx < 0 ? 1 : -1;
+  selectDrink((current + step + photos.length) % photos.length);
+}, { passive: true });
