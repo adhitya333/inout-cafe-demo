@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="page-type" content="place"><meta name="site-kind" content="other"><meta name="page-kind" content="place">
+<title>In Out Cafe · Hand-brewed coffee and croissants</title>
+<meta name="description" content="In Out Cafe: espresso from AED 10, hand-brewed coffee, iced lattes and croissants from the glass case.">
+<meta property="og:title" content="In Out Cafe · Hand-brewed coffee and croissants">
+<meta property="og:description" content="Espresso from AED 10, hand-brewed coffee and croissants from the glass case.">
+<meta property="og:image" content="../assets/og.jpg">
+<meta name="theme-color" content="#efeeea">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Palette taken from the room: white stacked-stone wall, concrete counter, black fittings, amber neon sign, black-and-white marble floor. */
+:root{--t-h1:clamp(46px,6.4vw,100px);--t-h2:clamp(36px,4.4vw,68px);--t-h3:clamp(20px,1.6vw,24px);--t-num:clamp(30px,2.8vw,42px);--t-band:clamp(26px,3vw,42px);--t-body:17px;--t-ui:14px;--stone:#efeeea;--paper:#fafaf7;--concrete:#8f8d88;--concrete-2:#d9d7d1;--graphite:#1c1c1e;--black:#0f0f10;--neon:#ffc94a;--neon-2:#ffdf8a;--muted:#5f5d59;
+  --display:'Big Shoulders Display',Impact,sans-serif;--body:'Figtree',system-ui,sans-serif;--wrap:min(1240px,100% - 48px);--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--stone);color:var(--black);font:400 var(--t-body)/1.6 var(--body);overflow-x:clip}
+main{overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:fixed;left:12px;top:12px;z-index:99;padding:12px 18px;background:var(--black);color:var(--paper);border-radius:10px;transform:translateY(-160%)}.skip:focus{transform:none}
+:focus-visible{outline:3px solid var(--neon);outline-offset:3px;box-shadow:0 0 0 6px var(--black)}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:.005em;text-transform:uppercase;line-height:.98;margin:0}
+.eyebrow{font:600 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;margin:0 0 18px;color:var(--muted)}
+
+/* One button: black pill, steps on hover, presses on click */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--black);color:var(--paper);border:2px solid var(--black);box-shadow:0 4px 0 var(--neon);font:600 15px/1 var(--body);text-decoration:none;cursor:pointer;transition:transform .2s var(--ease),box-shadow .2s var(--ease),background .2s,color .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--neon)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--neon)}
+.btn svg{width:18px;height:18px}
+.on-dark .btn{background:var(--neon);color:var(--black);border-color:var(--neon);box-shadow:0 4px 0 var(--paper)}
+.on-dark .btn:hover{box-shadow:0 6px 0 var(--paper)}
+.link{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:15px;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 9px)/0 2px no-repeat;transition:background-size .3s var(--ease)}
+.link:hover{background-size:100% 2px}
+
+/* Nav */
+.nav{position:sticky;top:14px;z-index:20;margin-top:14px}
+.nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;background:var(--paper);border:2px solid var(--black);border-radius:18px;padding:8px 10px 8px 22px;box-shadow:0 4px 0 var(--black)}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:600;font-size:var(--t-ui);text-transform:uppercase;letter-spacing:.05em}
+.nav ul a{text-decoration:none;display:inline-flex;min-height:44px;align-items:center;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 10px)/0 2px no-repeat;transition:background-size .3s var(--ease)}
+.nav ul a:hover{background-size:100% 2px}
+.nav .logo img{height:30px;width:auto}
+.nav .btn{justify-self:end;min-height:46px;padding:0 20px;font-size:14px;box-shadow:none}
+.nav .btn:hover{box-shadow:0 4px 0 var(--neon)}
+
+/* Hero */
+.hero{padding:70px 0 150px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:var(--t-h1)}
+.hero h1 span{display:block}
+.hero h1 mark{background:var(--neon);color:var(--black);padding:0 .08em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero p{max-width:450px;font-size:var(--t-body);color:var(--muted);margin:26px 0 30px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:22px}
+.stats{display:flex;margin-top:46px}
+.stats div{padding:0 26px;border-left:2px solid var(--black)}.stats div:first-child{padding-left:0;border-left:0}
+.stats b{display:block;font:700 var(--t-num)/.95 var(--display)}
+.stats b small{font-size:.45em;margin-right:4px;vertical-align:.55em}
+.stats span{font-size:var(--t-ui);color:var(--muted);font-weight:500}
+.shot{position:relative}
+.shot .frame{aspect-ratio:4/5}
+.ticket{position:absolute;left:-28px;bottom:36px;z-index:2;background:var(--paper);border:2px solid var(--black);border-radius:14px;padding:14px 18px;box-shadow:5px 5px 0 var(--black);min-width:210px}
+.ticket span{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.ticket b{display:flex;justify-content:space-between;gap:18px;font:700 var(--t-h3)/1.1 var(--display);text-transform:uppercase;margin-top:6px}
+.checks{position:absolute;width:132px;height:66px;background:conic-gradient(var(--black) 25%,transparent 0 50%,var(--black) 0 75%,transparent 0) 0 0/33px 33px}
+.shot .checks{top:-22px;right:-22px;z-index:-1}
+
+/* Frames: straight, square-cornered-ish, always cover their box */
+.frame{margin:0;border:2px solid var(--black);border-radius:22px;overflow:hidden;background:var(--concrete-2)}
+.frame img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.frame:hover img{transform:scale(1.03)}
+
+/* Tilted price band */
+.band{position:relative;z-index:5;margin:-60px -60px 0;transform:rotate(-2.5deg);background:var(--neon);border-block:3px solid var(--black);overflow:hidden;padding:14px 0}
+.band__track{display:flex;width:max-content;gap:30px;align-items:center;animation:slide 40s linear infinite}
+.band span{font:700 var(--t-band)/1 var(--display);text-transform:uppercase;white-space:nowrap}
+.band span em{font-style:normal;-webkit-text-stroke:2px var(--black);color:transparent;margin-left:12px}
+.band i{width:26px;height:26px;flex:none;background:var(--black);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+@keyframes slide{to{transform:translateX(-50%)}}
+.paused .band__track{animation-play-state:paused}
+
+/* Drinks rail on graphite */
+.drinks{background:var(--graphite);color:var(--paper);padding:140px 0 0;margin-top:-40px}
+.drinks__head{display:grid;grid-template-columns:1fr 360px;gap:40px;align-items:end;margin-bottom:40px}
+.drinks .eyebrow{color:var(--neon)}
+.drinks h2{font-size:var(--t-h2)}
+.drinks h2 span{color:var(--neon)}
+.drinks__head p:not(.eyebrow){margin:0;color:#c9c7c1;font-size:var(--t-body)}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding:30px max(24px,calc((100vw - 1240px)/2)) 40px;scrollbar-width:none;align-items:center}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 250px;scroll-snap-align:center;background:var(--paper);color:var(--black);border:2px solid var(--black);border-radius:24px;padding:12px 12px 20px;text-decoration:none;transition:transform .45s var(--ease)}
+.card:hover{transform:translateY(-2px)}
+.card.is-active{background:var(--neon);transform:scale(1.06)}
+.card__img{aspect-ratio:1;border-radius:16px;overflow:hidden;background:var(--concrete-2)}
+.card__img img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.card:hover .card__img img{transform:scale(1.03)}
+.card__row{display:flex;justify-content:space-between;align-items:center;margin:16px 4px 6px}
+.tag{padding:5px 12px;border-radius:999px;border:2px solid var(--black);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.price{font:700 var(--t-h3)/1 var(--display)}
+.card h3{font-size:var(--t-h3);line-height:1;margin:0 4px}
+.rail-nav{display:flex;justify-content:center;gap:14px;padding-bottom:70px}
+.round{width:54px;height:54px;border-radius:50%;border:2px solid var(--neon);background:transparent;color:var(--neon);display:grid;place-items:center;cursor:pointer;transition:transform .2s var(--ease),background .2s,color .2s}
+.round:hover{background:var(--neon);color:var(--black);transform:translateY(-2px)}.round:active{transform:translateY(2px)}
+.round svg{width:22px;height:22px}
+.floor{height:44px;background:conic-gradient(var(--paper) 25%,var(--black) 0 50%,var(--paper) 0 75%,var(--black) 0) 0 0/44px 44px}
+
+/* The café */
+.cafe{padding:120px 0}
+.cafe .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:70px;align-items:center}
+.cafe h2{font-size:var(--t-h2)}
+.cafe p{color:var(--muted);max-width:430px;margin:24px 0 30px}
+.cafe__photos{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:300px 300px;gap:16px}
+.cafe__photos .frame:first-child{grid-row:span 2}
+
+/* Croissant combos on black */
+.combos{background:var(--black);color:var(--paper);padding:120px 0}
+.combos .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.combos .eyebrow{color:var(--neon)}
+.combos h2{font-size:var(--t-h2)}
+.combos ul{list-style:none;margin:34px 0 36px;padding:0;border-top:2px solid #2c2c2e}
+.combos li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:18px 0;border-bottom:2px solid #2c2c2e;font:600 var(--t-h3)/1.15 var(--display);text-transform:uppercase}
+.combos li b{color:var(--neon);font-weight:700;white-space:nowrap}
+.combos .frame{border-color:#2c2c2e;aspect-ratio:4/3}
+
+/* Close */
+.close{background:var(--neon);text-align:center;padding:130px 0 120px;border-top:3px solid var(--black)}
+.close h2{font-size:var(--t-h1)}
+.close p{margin:24px auto 36px;max-width:460px;font-size:var(--t-body)}
+
+footer{background:var(--black);color:#c9c7c1;padding:34px 0 calc(34px + env(safe-area-inset-bottom));font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between}
+footer img{height:26px;width:auto}
+.demo{flex-basis:100%;margin:6px 0 0;padding-top:18px;border-top:1px dashed #3a3a3c;color:#a9a7a1;font-size:13px}
+.pause{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #4a4a4c;background:transparent;color:inherit;font:600 13px var(--body);cursor:pointer}
+
+/* Entrance on load */
+[data-enter]>*{animation:rise .9s var(--ease) both}
+[data-enter]>*:nth-child(2){animation-delay:.08s}[data-enter]>*:nth-child(3){animation-delay:.16s}[data-enter]>*:nth-child(4){animation-delay:.24s}
+.shot{animation:rise 1s .2s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+
+@media (max-width:980px){
+  .nav ul{display:none}.nav .wrap{grid-template-columns:auto 1fr;padding-left:16px}
+  .hero{padding:44px 0 130px}
+  .hero .wrap,.cafe .wrap,.combos .wrap,.drinks__head{grid-template-columns:1fr}
+  .shot{max-width:560px;width:100%;margin-inline:auto}
+  .ticket{left:16px}
+  .shot .checks{right:-10px}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{--wrap:calc(100% - 32px)}
+  .nav{top:10px;margin-top:10px}.nav .logo img{height:24px}.nav .btn{padding:0 16px;font-size:13px}
+  .hero p{margin:20px 0 24px}
+  .actions .btn{width:100%}
+  .stats{margin-top:30px}.stats div{padding:0 14px}
+  .hero{position:relative;isolation:isolate;padding:44px 0 130px}
+  .shot{position:absolute;inset:0;z-index:-1;max-width:none;animation:none}
+  .shot .frame{height:100%;aspect-ratio:auto;border:0;border-radius:0}
+  .shot .frame img{object-position:70% 50%}
+  .shot .frame:hover img{transform:none}
+  .shot:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,15,16,.5) 0%,rgba(15,15,16,.66) 40%,rgba(15,15,16,.82) 78%,rgba(15,15,16,.9) 100%)}
+  .hero{color:var(--paper)}
+  .hero h1 mark{color:var(--black)}
+  .hero p,.stats span{color:#dad8d2}
+  .stats div{border-color:rgba(250,250,247,.5)}
+  .hero .btn{background:var(--neon);color:var(--black);border-color:var(--neon);box-shadow:0 4px 0 var(--paper)}
+  .ticket{display:none}
+  .shot .checks{display:none}
+  .band{margin-top:-56px}
+  .drinks{padding-top:110px}
+  .card{flex-basis:58%;padding:9px 9px 14px;border-radius:20px}
+  .card__img{border-radius:13px}
+  .card__row{margin:12px 2px 4px}
+  .tag{font-size:11px;padding:4px 9px}
+  .cafe,.combos{padding:84px 0}
+  .cafe__photos{grid-template-columns:1fr 1fr;grid-template-rows:280px 180px}
+  .cafe__photos .frame:first-child{grid-row:auto;grid-column:span 2}
+  .close{padding:96px 0 100px}
+  .close .btn{width:100%}
+}
+
+/* One type scale: h1, h2, h3/card, numbers, body, UI */
+@media (max-width:600px){:root{--t-h1:clamp(38px,11vw,52px);--t-h2:clamp(30px,8.6vw,40px);--t-h3:18px;--t-num:28px;--t-band:24px;--t-body:16px}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<!-- Concept A · "Stone & Neon" · layout energy from the poster reference (heavy caps, tilted band, highlighted drinks rail, checkerboard); colours from the café itself. Prices read from the café's own menu board. -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <ul>
+      <li><a href="#drinks">Drinks</a></li>
+      <li><a href="#cafe">The café</a></li>
+      <li><a href="#combos">Combos</a></li>
+    </ul>
+    <a class="logo" href="#main" aria-label="In Out Cafe home"><img src="../assets/logo-dark-360.webp" srcset="../assets/logo-dark-360.webp 360w, ../assets/logo-dark-720.webp 720w" sizes="140px" width="1400" height="315" alt="In Out Cafe"></a>
+    <a class="btn" href="pop-menu.html">See the menu</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div data-enter>
+        <h1><span>Hand-brewed</span><span><mark>coffee &amp;</mark></span><span>croissants</span></h1>
+        <p>Espresso from AED 10, a cold-drip tower on the counter and croissants waiting in the glass case.</p>
+        <div class="actions">
+          <a class="btn" href="pop-menu.html">See the menu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="link" href="#cafe">See inside the café →&#xFE0E;</a>
+        </div>
+        <div class="stats">
+          <div><b><small>AED</small>10</b><span>espresso</span></div>
+          <div><b>8</b><span>coffees on the board</span></div>
+          <div><b>4</b><span>croissant combos</span></div>
+        </div>
+      </div>
+      <div class="shot">
+        <span class="checks" aria-hidden="true"></span>
+        <figure class="frame"><img src="../assets/cafe-detail-960.webp" srcset="../assets/cafe-detail-480.webp 480w, ../assets/cafe-detail-960.webp 960w, ../assets/cafe-detail-1360.webp 1360w" sizes="(max-width:980px) 92vw, 560px" width="960" height="720" alt="The In Out Cafe counter with its stone wall, menu board and lit sign" fetchpriority="high" style="object-position:62% 50%"></figure>
+        <div class="ticket"><span>On the board</span><b>Cappuccino <em style="font-style:normal">AED 15</em></b></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true">
+    <div class="band__track">
+      <span>Espresso<em>10</em></span><i></i><span>Americano<em>12</em></span><i></i><span>Cortado<em>15</em></span><i></i><span>Cappuccino<em>15</em></span><i></i><span>Latte<em>15</em></span><i></i><span>Matcha<em>18</em></span><i></i><span>Hand brewed<em>20</em></span><i></i>
+      <span>Espresso<em>10</em></span><i></i><span>Americano<em>12</em></span><i></i><span>Cortado<em>15</em></span><i></i><span>Cappuccino<em>15</em></span><i></i><span>Latte<em>15</em></span><i></i><span>Matcha<em>18</em></span><i></i><span>Hand brewed<em>20</em></span><i></i>
+    </div>
+  </div>
+
+  <section class="drinks on-dark" id="drinks">
+    <div class="wrap drinks__head">
+      <div><p class="eyebrow">Signature drinks</p><h2>Drinks from <span>the board</span></h2></div>
+      <p>Hot in white porcelain, iced in clear branded cups. Swipe through or use the arrows.</p>
+    </div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Signature drinks">
+      <a class="card" href="pop-menu.html"><div class="card__img"><img loading="lazy" src="../assets/menu-espresso-480.webp" srcset="../assets/menu-espresso-320.webp 320w, ../assets/menu-espresso-480.webp 480w, ../assets/menu-espresso-679.webp 679w" sizes="300px" width="480" height="340" alt="Espresso in a black cup and saucer"></div><div class="card__row"><span class="tag">Hot</span><span class="price">AED 10</span></div><h3>Espresso</h3></a>
+      <a class="card" href="pop-menu.html"><div class="card__img"><img loading="lazy" src="../assets/menu-americano-480.webp" srcset="../assets/menu-americano-480.webp 480w, ../assets/menu-americano-960.webp 960w" sizes="300px" width="480" height="358" alt="Black coffee in a white In Out Cafe cup"></div><div class="card__row"><span class="tag">Hot</span><span class="price">AED 12</span></div><h3>Americano</h3></a>
+      <a class="card" href="pop-menu.html"><div class="card__img"><img loading="lazy" src="../assets/menu-cappuccino-480.webp" srcset="../assets/menu-cappuccino-480.webp 480w, ../assets/menu-cappuccino-960.webp 960w" sizes="300px" width="480" height="358" alt="Cappuccino with a cocoa smile"></div><div class="card__row"><span class="tag">Hot</span><span class="price">AED 15</span></div><h3>Cappuccino</h3></a>
+      <a class="card" href="pop-menu.html"><div class="card__img"><img loading="lazy" src="../assets/menu-latte-480.webp" srcset="../assets/menu-latte-480.webp 480w, ../assets/menu-latte-960.webp 960w" sizes="300px" width="480" height="358" alt="Latte with swan art in a white In Out Cafe cup"></div><div class="card__row"><span class="tag">Hot</span><span class="price">AED 15</span></div><h3>Latte</h3></a>
+      <a class="card" href="pop-menu.html"><div class="card__img"><img loading="lazy" src="../assets/menu-iced-spanish-latte-480.webp" srcset="../assets/menu-iced-spanish-latte-480.webp 480w, ../assets/menu-iced-spanish-latte-960.webp 960w" sizes="300px" width="480" height="358" alt="Iced Spanish latte in a branded cup"></div><div class="card__row"><span class="tag">Iced</span></div><h3>Iced Spanish latte</h3></a>
+      <a class="card" href="pop-menu.html"><div class="card__img"><img loading="lazy" src="../assets/menu-iced-cappuccino-480.webp" srcset="../assets/menu-iced-cappuccino-480.webp 480w, ../assets/menu-iced-cappuccino-960.webp 960w" sizes="300px" width="480" height="358" alt="Iced cappuccino with foam and cocoa"></div><div class="card__row"><span class="tag">Iced</span></div><h3>Iced cappuccino</h3></a>
+      <a class="card" href="pop-menu.html"><div class="card__img"><img loading="lazy" src="../assets/menu-classic-mocha-480.webp" srcset="../assets/menu-classic-mocha-480.webp 480w, ../assets/menu-classic-mocha-960.webp 960w" sizes="300px" width="480" height="358" alt="Classic mocha with latte art"></div><div class="card__row"><span class="tag">Hot</span></div><h3>Classic mocha</h3></a>
+    </div>
+    <div class="rail-nav">
+      <button class="round" data-dir="-1" aria-label="Previous drink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="round" data-dir="1" aria-label="Next drink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="floor" aria-hidden="true"></div>
+  </section>
+
+  <section class="cafe" id="cafe">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">The café</p>
+        <h2>Come for the cup, stay for the window seat</h2>
+        <p>White armchairs on black-and-white marble, a concrete counter lit by its own sign and tall windows onto the street.</p>
+        <a class="btn" href="pop-menu.html">See the menu</a>
+      </div>
+      <div class="cafe__photos">
+        <figure class="frame"><img loading="lazy" src="../assets/cafe-space-765.webp" srcset="../assets/cafe-space-480.webp 480w, ../assets/cafe-space-765.webp 765w" sizes="(max-width:600px) 92vw, 330px" width="765" height="1020" alt="White armchairs, dark tables and marble floors inside In Out Cafe"></figure>
+        <figure class="frame"><img loading="lazy" src="../assets/cafe-counter-960.webp" srcset="../assets/cafe-counter-480.webp 480w, ../assets/cafe-counter-960.webp 960w" sizes="(max-width:600px) 46vw, 330px" width="960" height="448" alt="The lit In Out Cafe counter in the evening" style="object-position:48% 60%"></figure>
+        <figure class="frame"><img loading="lazy" src="../assets/coffee-art-480.webp" srcset="../assets/coffee-art-320.webp 320w, ../assets/coffee-art-480.webp 480w, ../assets/coffee-art-574.webp 574w" sizes="(max-width:600px) 46vw, 330px" width="480" height="853" alt="A white In Out Cafe cup with leaf-shaped latte art" style="object-position:50% 72%"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="combos on-dark" id="combos">
+    <div class="wrap">
+      <figure class="frame"><img loading="lazy" src="../assets/food-display-960.webp" srcset="../assets/food-display-480.webp 480w, ../assets/food-display-960.webp 960w, ../assets/food-display-1360.webp 1360w" sizes="(max-width:980px) 92vw, 560px" width="960" height="720" alt="Croissants, muffins, cupcakes and cinnamon rolls in the glass case"></figure>
+      <div>
+        <p class="eyebrow">From the glass case</p>
+        <h2>Croissant combos</h2>
+        <ul>
+          <li>Americano + croissant <b>AED 16</b></li>
+          <li>Cappuccino + croissant <b>AED 19</b></li>
+          <li>Latte + croissant <b>AED 19</b></li>
+          <li>Spanish latte + croissant <b>AED 22</b></li>
+        </ul>
+        <a class="btn" href="pop-menu.html">See the menu</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="close">
+    <div class="wrap">
+      <h2>See you at the counter</h2>
+      <p>Look for the lit sign: In Out Cafe, in big warm letters.</p>
+      <a class="btn" href="pop-menu.html">See the menu</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/logo-light-360.webp" width="1400" height="315" alt="In Out Cafe">
+    <span>© 2026 In Out Cafe</span>
+    <button class="pause" type="button" aria-pressed="false">Pause motion</button>
+    <p class="demo">Demo concept: a design proposal made for In Out Cafe. This is not the café's official website.</p>
+  </div>
+</footer>
+
+<script>
+const rail=document.getElementById('rail'),cards=[...rail.querySelectorAll('.card')];
+// the browser reports which card crosses the middle, so nothing is measured while swiping
+const mid=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&cards.forEach(c=>c.classList.toggle('is-active',c===e.target))),{root:rail,rootMargin:'0px -49.5% 0px -49.5%'});cards.forEach(c=>mid.observe(c));
+document.querySelectorAll('[data-dir]').forEach(b=>b.addEventListener('click',()=>rail.scrollBy({left:Number(b.dataset.dir)*(cards[0].offsetWidth+22),behavior:'smooth'})));
+// open on the third card so the highlighted one sits mid-rail
+addEventListener('load',()=>{rail.scrollLeft=cards[2].offsetLeft-(rail.clientWidth-cards[2].offsetWidth)/2;});
+const pause=document.querySelector('.pause');pause.addEventListener('click',()=>{const on=document.body.classList.toggle('paused');pause.setAttribute('aria-pressed',on);pause.textContent=on?'Play motion':'Pause motion';});
+</script>
+</body>
+</html>

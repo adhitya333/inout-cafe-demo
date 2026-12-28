@@ -1,0 +1,154 @@
+{
+  "cafe-counter": {
+    "alt": "The softly illuminated In-Out Cafe counter at dusk",
+    "width": 1360,
+    "height": 635,
+    "src": "/assets/cafe-counter-1360.webp",
+    "srcset": "/assets/cafe-counter-320.webp 320w, /assets/cafe-counter-480.webp 480w, /assets/cafe-counter-960.webp 960w, /assets/cafe-counter-1360.webp 1360w",
+    "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASogAA8APwFIu1grIqckmAFgIAliALDsC/DZsGr+VTOYA0AA/qZnQwmgr8WQw27jd3NIvbEtKaB7NiFHQR3kGcD7nuJ/xtqyIQRWLzgH5G81x57Qpkt0he86k+0xkAAA"
+  },
+  "cafe-space": {
+    "alt": "White armchairs, dark tables and marble floors inside In-Out Cafe",
+    "width": 765,
+    "height": 1020,
+    "src": "/assets/cafe-space-765.webp",
+    "srcset": "/assets/cafe-space-320.webp 320w, /assets/cafe-space-480.webp 480w, /assets/cafe-space-765.webp 765w",
+    "lqip": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAABwBwCdASogACsAPwFor1CrJaQisBqoAWAgCWUAxr+rAWbMs8X3+NNQ6E/M8cLMfG2GoQhC9UFBx5Ej8a7erKbNaZ0kAAD8XUrB6p1Ar7d8uMqSqnzxNa8CDtEORIO1wWDzyWtEJLTX+X/N9NS1807w8AwcJmnKBB5JD4lGlLEk0f1R4vRbAR+Nt4VLy3jqkTcb7axjYB+YOiA/n8DW8JBlJH2l7stZRtk8J4+kP2xsM52m/iPTAIlej+9eilwKyKhrzAzf8VbMlIyEibHhYUOD8Q/RUwinMOqMAA=="
+  },
+  "cafe-detail": {
+    "alt": "Coffee equipment and warm lettering against the café’s stone wall",
+    "width": 1360,
+    "height": 1020,
+    "src": "/assets/cafe-detail-1360.webp",
+    "srcset": "/assets/cafe-detail-320.webp 320w, /assets/cafe-detail-480.webp 480w, /assets/cafe-detail-960.webp 960w, /assets/cafe-detail-1360.webp 1360w",
+    "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBQCdASogABgAPwF2sFCrJ6SisBgIAWAgCWcAzFgxRLEBDpR+MX/CtnH18lYzB7//oAD+po7z1NThM0zOzq9P+dF1ijoE4WlXBUyEG46P6VwAHOkL5LDrtRbeA0NtBrQa4B5O3nZVDWw09KX/qqwetrLlg3M5YVp7ir3IV98pmzVrWxDZvABVDuK9iX1yYmMrAAAA"
+  },
+  "food-display": {
+    "alt": "Pastries arranged inside the café’s glass display",
+    "width": 1360,
+    "height": 1020,
+    "src": "/assets/food-display-1360.webp",
+    "srcset": "/assets/food-display-320.webp 320w, /assets/food-display-480.webp 480w, /assets/food-display-960.webp 960w, /assets/food-display-1360.webp 1360w",
+    "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBQCdASogABgAPv1uq06rJqOiMBgMAWAfiUAZQAIcvA8JmzjltZdp4fe0ZxW76u9rDYHAAP7ljg6TE68ZNZDO1P4x7toW1EKyNOCtcMxNje5m2JHDOcUnMA3A966Jh+fxbuxEZHabQCzsuNACEYGu8Nzl/ULi1jlkznUwdybAAA=="
+  },
+  "coffee-art": {
+    "alt": "A white In-Out Cafe cup with leaf-shaped latte art",
+    "width": 574,
+    "height": 1020,
+    "src": "/assets/coffee-art-574.webp",
+    "srcset": "/assets/coffee-art-320.webp 320w, /assets/coffee-art-480.webp 480w, /assets/coffee-art-574.webp 574w",
+    "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAACwBwCdASogADkAPwFwrlGrJiQisBQIAWAgCUAZBA0o7wxKQFacFWsNkJnTeBaw5G4h8lQlMrObunyn0YJ2OIj85LNhsiNgAP7qdEipgHk4zZmI8ijaf1/Q8q+djFYE+T3Ma37csqf0dglJ3aPVOx9eK4ltGFqIPjFGmpa6YfnbuPdNJhSArp/wPYhjtNWjD+uxnNVyZ1BRoKvUi1w5tmOjBDdtIqVmOB++uPQhfpU9CeGMGNmHjuHzxSTsHYVAbjsnM/27O/zseZy1dh/AxmGvPpXUeJ4A3cDnSsl7+ZTJFKdpTPx8Oy8gAAA="
+  },
+  "pastries": {
+    "alt": "An assortment of pastries on wooden display boards",
+    "width": 765,
+    "height": 670,
+    "src": "/assets/pastries-765.webp",
+    "srcset": "/assets/pastries-320.webp 320w, /assets/pastries-480.webp 480w, /assets/pastries-765.webp 765w",
+    "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACwBACdASogABwAPwFuq08rJqOiMAgBYCAJQBYj8dglIVgj3MV1PNxwHBoyF+AAAP4iPUZL+622m9ppqSJOn5Lp7MqJp45j9xpH2KQl8OFm/j3pM1Qe+yYOziBcyiQmlajmy6gPm0Vtj+4BH8jrdWCE8Bgb0GeoCfNePpRs6fSgjWhyzcohxexFbn4qOzgxU57LPcH2hDVJUmdR3CAAAA=="
+  },
+  "coffee-gold": {
+    "alt": "A branded coffee cup with a metallic gold-colored garnish",
+    "width": 681,
+    "height": 1020,
+    "src": "/assets/coffee-gold-681.webp",
+    "srcset": "/assets/coffee-gold-320.webp 320w, /assets/coffee-gold-480.webp 480w, /assets/coffee-gold-681.webp 681w",
+    "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwBQCdASogADAAPwF4slIrJ6SiqqgBYCAJZwAA/h5uHgCv0S2RSrhMfRzrJQ1GkPFzBuuAbGA4AAD++9yxyF/EqDMGpzM67lrL00RJ8uuZomD5eQE+Q8FiXaVKS1Hvzzp1GFsAvSqLc8vadrz1BCIRQVWmhFQbM853jzUTUdAAAA=="
+  },
+  "coffee-cream": {
+    "alt": "A layered iced drink in a branded clear cup",
+    "width": 1360,
+    "height": 1020,
+    "src": "/assets/coffee-cream-1360.webp",
+    "srcset": "/assets/coffee-cream-320.webp 320w, /assets/coffee-cream-480.webp 480w, /assets/coffee-cream-960.webp 960w, /assets/coffee-cream-1360.webp 1360w",
+    "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwBQCdASogABgAPwF4tFOrJyUiqAgBYCAJZQDKAFn/zznZI2GT1WNK4pVdmUrTaXfiYAD+9Pf/WKM0hTfYJ0XoxtMFr3LWGpPVYUZAoR7vedAysWHINFbtiKtO8mbLArrssAAA"
+  },
+  "iced-latte": {
+    "alt": "An iced coffee in an In-Out branded cup",
+    "width": 2752,
+    "height": 1536,
+    "src": "/assets/iced-latte-2400.webp",
+    "srcset": "/assets/iced-latte-320.webp 320w, /assets/iced-latte-480.webp 480w, /assets/iced-latte-960.webp 960w, /assets/iced-latte-1600.webp 1600w, /assets/iced-latte-2400.webp 2400w",
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwBACdASogABIAPwF0sFKrJqSiqAqpYCAJZQDE2DUR/OwDGhvrvDKV7EbFd70CMuAA/vAF0WbFsn4XWW4xhGvYNyY31pl35T+OW29QNbydmkXepA6dtsAMGv4q4AAA"
+  },
+  "menu-espresso": {
+    "alt": "Espresso in a black cup and saucer",
+    "width": 679,
+    "height": 481,
+    "src": "/assets/menu-espresso-679.webp",
+    "srcset": "/assets/menu-espresso-320.webp 320w, /assets/menu-espresso-480.webp 480w, /assets/menu-espresso-679.webp 679w",
+    "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAADwBQCdASogABcAPwFqsFErJaSisBgIAWAgCWIAyyw0PPnrPhtZiFIl0cvDQN5LePnevLcvRZbCQAD+7Zlg9KhXKgIeSFCTtpbv2XZ6oQV6L980M0VHK9yza56GN5v/cG3z1KM17ZOxWOzeHyMhWLOe+GAK3GI7jhU8p6po4F+Ot37JlQUpeslFyrHxuqi30MrOrTBEbtjEag/YE9KR72SrAkEAAA=="
+  },
+  "menu-americano": {
+    "alt": "Black coffee in a white In-Out Cafe cup",
+    "width": 2400,
+    "height": 1792,
+    "src": "/assets/menu-americano-2400.webp",
+    "srcset": "/assets/menu-americano-320.webp 320w, /assets/menu-americano-480.webp 480w, /assets/menu-americano-960.webp 960w, /assets/menu-americano-1600.webp 1600w, /assets/menu-americano-2400.webp 2400w",
+    "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACQBQCdASogABgAPwFqr1ErJaQisBgIAWAgCUAHyA2wAFiu0l3GKL7Ima8seo8GZjl+sXGqAAD+7VACQ18SqBP0lqzZNH3RjXkEAb3hJOFjJszFwFYkC9x89+Di+PAuhKGfVKzi5yp7KpdNm54BO0EFgAAAAA=="
+  },
+  "menu-cafe-latte": {
+    "alt": "Café latte with swan art in a clear glass",
+    "width": 2400,
+    "height": 1792,
+    "src": "/assets/menu-cafe-latte-2400.webp",
+    "srcset": "/assets/menu-cafe-latte-320.webp 320w, /assets/menu-cafe-latte-480.webp 480w, /assets/menu-cafe-latte-960.webp 960w, /assets/menu-cafe-latte-1600.webp 1600w, /assets/menu-cafe-latte-2400.webp 2400w",
+    "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBQCdASogABgAPwFyrFArJyQisBgIAWAgCUAAEe7DCLDAz4z/Hyvo5pzAysqF/AK76oAA/up59FDaNduy2dhi117Mwyu8lAsd0BLYLuuc5zbb2MVfACzqnHwD3+2HvVjXhpIcc670Ra5//Hb6G/LP7K89ZdhZ+v20JxO7w+E+mgryD2O9AAAA"
+  },
+  "menu-latte": {
+    "alt": "Latte with swan art in a white In-Out Cafe cup",
+    "width": 2400,
+    "height": 1792,
+    "src": "/assets/menu-latte-2400.webp",
+    "srcset": "/assets/menu-latte-320.webp 320w, /assets/menu-latte-480.webp 480w, /assets/menu-latte-960.webp 960w, /assets/menu-latte-1600.webp 1600w, /assets/menu-latte-2400.webp 2400w",
+    "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBQCdASogABgAPwFyrlCrJyQisBgIAWAgCUAYG4aN+PgUH2QjdtE0xanWTCHx5CP7RZjUAP7qeZXMlJBrNHMwKsfx0/VjLN8S+YiYj3L+EBgO7jsMIEutMHfHo2ZsD3w6YUGxkKGjS8bfXrofos6QkFTP+SNciH2zS5P+i7wrkSgAAAA="
+  },
+  "menu-cappuccino": {
+    "alt": "Cappuccino with a cocoa smile in a white In-Out Cafe cup",
+    "width": 2400,
+    "height": 1792,
+    "src": "/assets/menu-cappuccino-2400.webp",
+    "srcset": "/assets/menu-cappuccino-320.webp 320w, /assets/menu-cappuccino-480.webp 480w, /assets/menu-cappuccino-960.webp 960w, /assets/menu-cappuccino-1600.webp 1600w, /assets/menu-cappuccino-2400.webp 2400w",
+    "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBQCdASogABgAPwFosFGrJSSisBgIAWAgCWUAAI90ZVwyfpYLR0LSIa0oZXEJx6orwAD+6oEHCSgJBGc6i6iOodgLK8yc1zWTFYF8cI4kKcZy2Td46U8GG1x7iPkrI3YZdJF36i7tut1g0OHYCOFZ1WAAAA=="
+  },
+  "menu-classic-mocha": {
+    "alt": "Classic mocha with latte art in a white In-Out Cafe cup",
+    "width": 2400,
+    "height": 1792,
+    "src": "/assets/menu-classic-mocha-2400.webp",
+    "srcset": "/assets/menu-classic-mocha-320.webp 320w, /assets/menu-classic-mocha-480.webp 480w, /assets/menu-classic-mocha-960.webp 960w, /assets/menu-classic-mocha-1600.webp 1600w, /assets/menu-classic-mocha-2400.webp 2400w",
+    "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwBQCdASogABgAPwFsrk+rJiQiMAgBYCAJYwC06CHgUg6jK3DDFd16LaGGihCz+ecnVpKU7yAA/uceqsrpQKctI4+iuKbNYc42j0X7k33Y5N5FJ5DK6duBxuMA6SVU53jUSmPYSYfZDwdqZT4m4rvBRgzgAAAA"
+  },
+  "menu-hot-chocolate": {
+    "alt": "Hot chocolate in a white In-Out Cafe cup",
+    "width": 2400,
+    "height": 1792,
+    "src": "/assets/menu-hot-chocolate-2400.webp",
+    "srcset": "/assets/menu-hot-chocolate-320.webp 320w, /assets/menu-hot-chocolate-480.webp 480w, /assets/menu-hot-chocolate-960.webp 960w, /assets/menu-hot-chocolate-1600.webp 1600w, /assets/menu-hot-chocolate-2400.webp 2400w",
+    "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBQCdASogABgAPwFyrFArJyQisBgIAWAgCWMAxNg0b7QcAVw1X/oM4ThD4JMHYoIXAAD+6mp4vDMc+bT2LxClUZ6XfPomcS63t7L+tbwIR1dHCJTwBldu3zrU22tD/a1zDPuDuRT4Y2k/yDltSTLRJx6uXwIzXhQ7cERhUgA="
+  },
+  "menu-iced-cappuccino": {
+    "alt": "Iced cappuccino with foam and cocoa in an In-Out Cafe cup",
+    "width": 2400,
+    "height": 1792,
+    "src": "/assets/menu-iced-cappuccino-2400.webp",
+    "srcset": "/assets/menu-iced-cappuccino-320.webp 320w, /assets/menu-iced-cappuccino-480.webp 480w, /assets/menu-iced-cappuccino-960.webp 960w, /assets/menu-iced-cappuccino-1600.webp 1600w, /assets/menu-iced-cappuccino-2400.webp 2400w",
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQBQCdASogABgAPwF6t1CrKKYisAgBYCAJZwAAW+pl+/CsMRfQidf+cbYiObn9mf5ZdwAA/ucVbwo4eM9UOfweb0a4WOeBBIVpKvRCrMV5B359pzQYDWqah3XYAAAA"
+  },
+  "menu-iced-latte": {
+    "alt": "Iced latte in an In-Out Cafe cup",
+    "width": 2400,
+    "height": 1792,
+    "src": "/assets/menu-iced-latte-2400.webp",
+    "srcset": "/assets/menu-iced-latte-320.webp 320w, /assets/menu-iced-latte-480.webp 480w, /assets/menu-iced-latte-960.webp 960w, /assets/menu-iced-latte-1600.webp 1600w, /assets/menu-iced-latte-2400.webp 2400w",
+    "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwBACdASogABgAPwFqsFIrJSSisBgIAWAgCWUAvnsvxSH4YRdk3djxuLje3Z5WzOAA/u/IgYNRjlyQiSrDQbNuD9ssnc7X8T55IuASR7eNYucweEA1XuFGdaV0YZcpNkkLPsgP2R4aQzjalAA="
+  },
+  "menu-iced-spanish-latte": {
+    "alt": "Iced Spanish latte in an In-Out Cafe cup",
+    "width": 2400,
+    "height": 1792,
+    "src": "/assets/menu-iced-spanish-latte-2400.webp",
+    "srcset": "/assets/menu-iced-spanish-latte-320.webp 320w, /assets/menu-iced-spanish-latte-480.webp 480w, /assets/menu-iced-spanish-latte-960.webp 960w, /assets/menu-iced-spanish-latte-1600.webp 1600w, /assets/menu-iced-spanish-latte-2400.webp 2400w",
+    "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBQCdASogABgAPwF0rlCrJyQisBgIAWAgCWMAuwA0b9y9iqDWxPGosBMbnB6hjnzepAD+7T8szLZoVLPsLbomgddB6FeL0prDV08OeATvUUe/GZx9aH03kH0BV53pARs29gkrIo/X8K6PrCp0jeOrji6mAAAA"
+  }
+}

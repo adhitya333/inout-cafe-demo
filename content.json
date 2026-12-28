@@ -1,0 +1,176 @@
+{
+  "name": "In-Out Cafe",
+  "tagline": "Step in. Slow down.",
+  "description": "Explore the space, coffee and little moments at In-Out Cafe.",
+  "siteUrl": "https://inout-cafe.orange-koi-5774.chatgpt.site",
+  "navigation": {
+    "space": "The space",
+    "moments": "Little moments",
+    "menu": "Menu",
+    "gallery": "A closer look",
+    "reviews": "Kind words",
+    "visit": "Find us"
+  },
+  "copy": {
+    "heroEyebrow": "IN GOOD COMPANY",
+    "heroLines": [
+      "Step in.",
+      "Slow down."
+    ],
+    "heroNote": "Specialty coffee, fresh pastries and a quiet corner, all waiting just inside.",
+    "heroCta": "Take a look around",
+    "scrollCue": "Scroll to step in",
+    "spaceEyebrow": "01 / THE SPACE",
+    "spaceLines": [
+      "Find your",
+      "kind of quiet."
+    ],
+    "spaceNote": "Light on stone. A seat by the window. Let the outside wait.",
+    "spaceCaption": "ROOM TO EXHALE",
+    "momentEyebrow": "03 / LITTLE MOMENTS",
+    "momentLines": [
+      "Some moments",
+      "ask you to stay."
+    ],
+    "momentNote": "Follow the light. Take your time.",
+    "foodEyebrow": "04 / A CLOSER LOOK",
+    "foodLines": [
+      "A little something",
+      "to linger over."
+    ],
+    "foodNote": "Let your eyes wander.",
+    "menuCta": "See the menu",
+    "galleryEyebrow": "04 / A CLOSER LOOK",
+    "galleryTitle": "Between the moments.",
+    "galleryHint": "Drag to explore",
+    "closingEyebrow": "UNTIL YOUR NEXT LITTLE PAUSE",
+    "closingTitle": "See you inside.",
+    "backToTop": "Back to the beginning",
+    "menuEyebrow": "SOMETHING TO LOOK FORWARD TO",
+    "menuTitle": "The menu.",
+    "menuEmptyTitle": "Good things take a moment.",
+    "menuEmptyText": "Menu coming soon.",
+    "menuBack": "Back to the café",
+    "allCategories": "All",
+    "reviewsTitle": "A few kind words.",
+    "visitTitle": "Find your way in.",
+    "reservationCta": "Reserve a moment",
+    "whatsappCta": "Say hello",
+    "imageFallback": "IN-OUT CAFE",
+    "footerNote": "STEP IN. SLOW DOWN.",
+    "viewCursor": "View",
+    "dragCursor": "Drag",
+    "heroCoordinate": "IN-OUT CAFE · A MOMENT, HERE.",
+    "spaceImageCaption": "A SEAT BY THE WINDOW",
+    "momentSide": "LIGHT. TEXTURE. A LITTLE STILLNESS.",
+    "foodGalleryLabel": "Coffee and bites photo showcase",
+    "foodCardLabel": "A LITTLE TEMPTATION",
+    "previousPhotos": "Previous photos",
+    "nextPhotos": "Next photos",
+    "cafeGalleryLabel": "Inside In-Out Cafe",
+    "galleryCaptions": [
+      "The glow of the counter",
+      "A quiet corner",
+      "A closer look"
+    ],
+    "galleryFooter": "THREE CORNERS. ONE LITTLE ESCAPE.",
+    "categoryLabel": "Menu categories",
+    "menuPhotoCaption": "A LITTLE PREVIEW OF WHAT IS TO COME",
+    "marquee": [
+      "Specialty coffee",
+      "Fresh pastries",
+      "Slow mornings",
+      "Latte art",
+      "Iced & hot",
+      "A seat by the window"
+    ],
+    "signatureEyebrow": "02 / SIGNATURE POURS",
+    "signatureLines": [
+      "Poured with care,",
+      "cup by cup."
+    ],
+    "signatureNote": "Our most-loved coffees, from a smiling cappuccino to an iced Spanish latte.",
+    "signatureKeys": [
+      "menu-cappuccino",
+      "menu-cafe-latte",
+      "menu-iced-spanish-latte",
+      "menu-classic-mocha",
+      "menu-latte",
+      "menu-iced-cappuccino"
+    ],
+    "heroCardCaption": "TODAY'S POUR · LATTE ART",
+    "demoNote": "Demo concept: a design proposal made for In Out Cafe. This is not the café’s official website."
+  },
+  "menu": [
+    {
+      "category": "Hot Drinks",
+      "items": [
+        {
+          "name": "Espresso",
+          "imageKey": "menu-espresso",
+          "image": "/assets/menu-espresso-679.webp"
+        },
+        {
+          "name": "Americano",
+          "imageKey": "menu-americano",
+          "image": "/assets/menu-americano-2400.webp"
+        },
+        {
+          "name": "Café Latte",
+          "imageKey": "menu-cafe-latte",
+          "image": "/assets/menu-cafe-latte-2400.webp"
+        },
+        {
+          "name": "Latte",
+          "imageKey": "menu-latte",
+          "image": "/assets/menu-latte-2400.webp"
+        },
+        {
+          "name": "Cappuccino",
+          "imageKey": "menu-cappuccino",
+          "image": "/assets/menu-cappuccino-2400.webp"
+        },
+        {
+          "name": "Classic Mocha",
+          "imageKey": "menu-classic-mocha",
+          "image": "/assets/menu-classic-mocha-2400.webp"
+        },
+        {
+          "name": "Hot Chocolate",
+          "imageKey": "menu-hot-chocolate",
+          "image": "/assets/menu-hot-chocolate-2400.webp"
+        }
+      ]
+    },
+    {
+      "category": "Cold Drinks",
+      "items": [
+        {
+          "name": "Iced Cappuccino",
+          "imageKey": "menu-iced-cappuccino",
+          "image": "/assets/menu-iced-cappuccino-2400.webp"
+        },
+        {
+          "name": "Iced Latte",
+          "imageKey": "menu-iced-latte",
+          "image": "/assets/menu-iced-latte-2400.webp"
+        },
+        {
+          "name": "Iced Spanish Latte",
+          "imageKey": "menu-iced-spanish-latte",
+          "image": "/assets/menu-iced-spanish-latte-2400.webp"
+        }
+      ]
+    }
+  ],
+  "reviews": [],
+  "contact": {
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "whatsapp": "",
+    "instagram": "",
+    "mapEmbed": "",
+    "reservationLink": ""
+  }
+}
